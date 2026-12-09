@@ -1,9 +1,8 @@
 # OpenThrottle data
 
 World packages for [OpenThrottle](https://github.com/mbraeutigam/openthrottle), an arcade racing game on real
-streets. This repository holds no code: each [release](https://github.com/mbraeutigam/openthrottle_data/releases)
-carries a `catalog.json` and one `<track id>.zip` per track. The game reads the catalog of the latest release,
-downloads a track's package on the first tap and checks its SHA-256. Without a package it builds the world itself.
+streets. This repository holds no code, only a `catalog.json` and one `<track id>.zip` per track. The game reads the catalog
+from `https://raw.githubusercontent.com/mbraeutigam/openthrottle_data/main/catalog.json`, downloads a track's package on the first tap and checks its SHA-256. Without a package it builds the world itself.
 
 A package holds the world mesh (`.glb`), the street furniture (`.props.json`), the compiled track (`.json`) and the
 builder version (`.version`). They are made by the pipeline's `package` command from the main repository.

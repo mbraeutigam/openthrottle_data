@@ -1,0 +1,622 @@
+{
+  "format": 2,
+  "generated": "2026-12-09T10:23:12Z",
+  "packages": {
+    "de-a10-dreieck-werder": {
+      "builder": 3,
+      "file": "de-a10-dreieck-werder.zip",
+      "url": "de-a10-dreieck-werder.zip",
+      "size": 3044307,
+      "sha256": "1d60ad1ab842b1040c66225750ca9450cf8d0b0c8ea0e0afcbd78483d3835130",
+      "osm": "2026-12-08"
+    },
+    "de-a2-hannover-ost": {
+      "builder": 3,
+      "file": "de-a2-hannover-ost.zip",
+      "url": "de-a2-hannover-ost.zip",
+      "size": 3803919,
+      "sha256": "45df1e0527060f6b9374937f5543335c912248b80ce459d0a67a92c355cc96b6",
+      "osm": "2026-12-08"
+    },
+    "de-a4-erfurter-kreuz": {
+      "builder": 3,
+      "file": "de-a4-erfurter-kreuz.zip",
+      "url": "de-a4-erfurter-kreuz.zip",
+      "size": 2138914,
+      "sha256": "a7af014a605f8bc8ea6ae9480badf38bf7c297b14cf6d3dd840ec3b8324078ce",
+      "osm": "2026-12-05"
+    },
+    "de-a40-ruhrschnellweg": {
+      "builder": 3,
+      "file": "de-a40-ruhrschnellweg.zip",
+      "url": "de-a40-ruhrschnellweg.zip",
+      "size": 6178061,
+      "sha256": "8bfa7ca4786ef23455f39af6db2abe807146af04e6dbf6fa03eb47fc2f6a0b1b",
+      "osm": "2026-12-08"
+    },
+    "de-a8-irschenberg": {
+      "builder": 3,
+      "file": "de-a8-irschenberg.zip",
+      "url": "de-a8-irschenberg.zip",
+      "size": 4663048,
+      "sha256": "3a03649703e6624d390bbd8bda844b63b3fc9996b2c97d5b1133dfeeba6a9ff9",
+      "osm": "2026-12-08"
+    },
+    "de-a9-dessauer-rennstrecke": {
+      "builder": 3,
+      "file": "de-a9-dessauer-rennstrecke.zip",
+      "url": "de-a9-dessauer-rennstrecke.zip",
+      "size": 4999298,
+      "sha256": "58b58f03d2091d26aeacc374b50eba34ae7f979e11fa4d2c5c724bcf51255ea9",
+      "osm": "2026-12-08"
+    },
+    "de-arnstadt-altstadt": {
+      "builder": 3,
+      "file": "de-arnstadt-altstadt.zip",
+      "url": "de-arnstadt-altstadt.zip",
+      "size": 2134659,
+      "sha256": "3a701146da026530592676d13b633fc7eb6b8f1a6187f6d931aeeb6bae588084",
+      "osm": "2026-12-05"
+    },
+    "de-berlin-avus": {
+      "builder": 3,
+      "file": "de-berlin-avus.zip",
+      "url": "de-berlin-avus.zip",
+      "size": 4597188,
+      "sha256": "a08ee48f7c8f014d9d17c4efe1cccd5a0197481f525c6f0464929326574735df",
+      "osm": "2026-12-08"
+    },
+    "de-berlin-karl-marx-allee": {
+      "builder": 3,
+      "file": "de-berlin-karl-marx-allee.zip",
+      "url": "de-berlin-karl-marx-allee.zip",
+      "size": 2168777,
+      "sha256": "7fe622959e57c1e6e829154538447f0d80c3c28b9d6de3297f1c7b316ff15e66",
+      "osm": "2026-12-08"
+    },
+    "de-berlin-kreuzberg-kotti": {
+      "builder": 3,
+      "file": "de-berlin-kreuzberg-kotti.zip",
+      "url": "de-berlin-kreuzberg-kotti.zip",
+      "size": 2364273,
+      "sha256": "b83e8d66e7c2eb6316aafa1627741cc547e0fe344ff254654be67be30431d6f8",
+      "osm": "2026-12-08"
+    },
+    "de-berlin-strasse-des-17-juni": {
+      "builder": 3,
+      "file": "de-berlin-strasse-des-17-juni.zip",
+      "url": "de-berlin-strasse-des-17-juni.zip",
+      "size": 1028162,
+      "sha256": "7eadf6f748b5ea88d1eda018410bc2564f1ad5fe87ba5b11e4cfeee320603f6d",
+      "osm": "2026-12-08"
+    },
+    "de-berlin-unter-den-linden": {
+      "builder": 3,
+      "file": "de-berlin-unter-den-linden.zip",
+      "url": "de-berlin-unter-den-linden.zip",
+      "size": 2198148,
+      "sha256": "ae1cc8045f98f049003c7309f96b646df6669a28b12c7a9efe5c9531c2bfbb55",
+      "osm": "2026-12-08"
+    },
+    "de-boerde-ring": {
+      "builder": 3,
+      "file": "de-boerde-ring.zip",
+      "url": "de-boerde-ring.zip",
+      "size": 1336436,
+      "sha256": "53667c29826194fc7fe313c8827351b878b996bf30dfa7c733cf86f9667d52c2",
+      "osm": "2026-12-08"
+    },
+    "de-bremen-a27-ost": {
+      "builder": 3,
+      "file": "de-bremen-a27-ost.zip",
+      "url": "de-bremen-a27-ost.zip",
+      "size": 4575929,
+      "sha256": "c4ab9f90c41ff0aa4cc7914b3ebf5ae7c750f557f3092370e63e5208832ddac2",
+      "osm": "2026-12-08"
+    },
+    "de-bremen-schlachte": {
+      "builder": 3,
+      "file": "de-bremen-schlachte.zip",
+      "url": "de-bremen-schlachte.zip",
+      "size": 2538108,
+      "sha256": "d0e1e5caa0154c3704c905b8a11fb54860e30d42fd4ea531ff93a9f1ebc90233",
+      "osm": "2026-12-08"
+    },
+    "de-bremen-wallring": {
+      "builder": 3,
+      "file": "de-bremen-wallring.zip",
+      "url": "de-bremen-wallring.zip",
+      "size": 2115717,
+      "sha256": "a6e54cffe48d064933bd42b912ab104098af5e101175e62fe877cd9774768907",
+      "osm": "2026-12-08"
+    },
+    "de-bremerhaven-havenwelten": {
+      "builder": 3,
+      "file": "de-bremerhaven-havenwelten.zip",
+      "url": "de-bremerhaven-havenwelten.zip",
+      "size": 2158808,
+      "sha256": "119b76c42b5dbd909c159bddff569b0431bb18a5540cd0f1119a387b12a7205d",
+      "osm": "2026-12-08"
+    },
+    "de-chemnitz-nischel": {
+      "builder": 3,
+      "file": "de-chemnitz-nischel.zip",
+      "url": "de-chemnitz-nischel.zip",
+      "size": 1819764,
+      "sha256": "c14d6bdcbe8bf90a1e2b1f1aa12bc2450d58790172b02c5f210fbd6ac485a830",
+      "osm": "2026-12-07"
+    },
+    "de-cottbus-altstadt": {
+      "builder": 3,
+      "file": "de-cottbus-altstadt.zip",
+      "url": "de-cottbus-altstadt.zip",
+      "size": 1936117,
+      "sha256": "93ae0695ef63dd62e6bad7260ce5b9759b70f407c27e648c4f9db8bbf86aca2c",
+      "osm": "2026-12-08"
+    },
+    "de-dortmund-wallring": {
+      "builder": 3,
+      "file": "de-dortmund-wallring.zip",
+      "url": "de-dortmund-wallring.zip",
+      "size": 3192187,
+      "sha256": "c9814059a12eff028900a15283815b1f5c960671b488e13bb60df1b0f3a062f2",
+      "osm": "2026-12-08"
+    },
+    "de-dresden-blaues-wunder": {
+      "builder": 3,
+      "file": "de-dresden-blaues-wunder.zip",
+      "url": "de-dresden-blaues-wunder.zip",
+      "size": 2429858,
+      "sha256": "48b13143edf92ca9439f558acd6a613d99eef17482e57e6d73a725ac121538bb",
+      "osm": "2026-12-07"
+    },
+    "de-dresden-terrassenufer": {
+      "builder": 3,
+      "file": "de-dresden-terrassenufer.zip",
+      "url": "de-dresden-terrassenufer.zip",
+      "size": 1485741,
+      "sha256": "dd06f477f4e2b67aba2f9bdab6253e14218d07d2cc44fae7609f4bb752adf932",
+      "osm": "2026-12-07"
+    },
+    "de-duesseldorf-koe": {
+      "builder": 3,
+      "file": "de-duesseldorf-koe.zip",
+      "url": "de-duesseldorf-koe.zip",
+      "size": 4376922,
+      "sha256": "1e796de508bcbba9aa78cf66fc9e570d6c920372e6be04aad602095111b17d7b",
+      "osm": "2026-12-08"
+    },
+    "de-erfurt-bruehl": {
+      "builder": 3,
+      "file": "de-erfurt-bruehl.zip",
+      "url": "de-erfurt-bruehl.zip",
+      "size": 2090493,
+      "sha256": "473c8b2305725523275bc2849c16b0a06d8154d0048258d58426a9d5002fcefa",
+      "osm": "2026-12-05"
+    },
+    "de-fehmarn-sundbruecke": {
+      "builder": 3,
+      "file": "de-fehmarn-sundbruecke.zip",
+      "url": "de-fehmarn-sundbruecke.zip",
+      "size": 2084762,
+      "sha256": "bfaf50c7f8badac2d8e4530b76011f35406a01f873e923ee094873eb25c216b1",
+      "osm": "2026-12-08"
+    },
+    "de-flensburg-hafen": {
+      "builder": 3,
+      "file": "de-flensburg-hafen.zip",
+      "url": "de-flensburg-hafen.zip",
+      "size": 1859341,
+      "sha256": "02eeae6ecb1112f6ca56b53a3aa15c9907840f68a0e273ee64fbca26dc80ae53",
+      "osm": "2026-12-08"
+    },
+    "de-frankfurt-mainkai": {
+      "builder": 3,
+      "file": "de-frankfurt-mainkai.zip",
+      "url": "de-frankfurt-mainkai.zip",
+      "size": 1756995,
+      "sha256": "3ca485ce0aabd5aae75c24784bdf2e61785c68461f7439a5000e756b4b4f846f",
+      "osm": "2026-12-08"
+    },
+    "de-frankfurter-kreuz": {
+      "builder": 3,
+      "file": "de-frankfurter-kreuz.zip",
+      "url": "de-frankfurter-kreuz.zip",
+      "size": 4044276,
+      "sha256": "a57edd09faaca861c9fe33e7063ead58fabbaf7d6493490e18d727868f199163",
+      "osm": "2026-12-08"
+    },
+    "de-freiburg-altstadtring": {
+      "builder": 3,
+      "file": "de-freiburg-altstadtring.zip",
+      "url": "de-freiburg-altstadtring.zip",
+      "size": 2392438,
+      "sha256": "f5a9160394d35dad289566051e0e1a9bd52d0dea762d52701ff3cb7a6335c279",
+      "osm": "2026-12-08"
+    },
+    "de-goslar-altstadt": {
+      "builder": 3,
+      "file": "de-goslar-altstadt.zip",
+      "url": "de-goslar-altstadt.zip",
+      "size": 1414629,
+      "sha256": "f81c988f1d96753dcdba51954097b99cfc8812fb168a1f56a89053c40f3aa043",
+      "osm": "2026-12-08"
+    },
+    "de-gp-kurs-eifel": {
+      "builder": 3,
+      "file": "de-gp-kurs-eifel.zip",
+      "url": "de-gp-kurs-eifel.zip",
+      "size": 1984199,
+      "sha256": "0754353cc2df6aaf285496f2345bfa78ac9a0ae39fd161294300db58b02a810f",
+      "osm": "2026-12-08"
+    },
+    "de-grenzlandring": {
+      "builder": 3,
+      "file": "de-grenzlandring.zip",
+      "url": "de-grenzlandring.zip",
+      "size": 4222638,
+      "sha256": "d013162140685cc7d1a20f0bec8d3bf32a44e2d5660488a402c3466690e48622",
+      "osm": "2026-12-08"
+    },
+    "de-halle-saale-schleife": {
+      "builder": 3,
+      "file": "de-halle-saale-schleife.zip",
+      "url": "de-halle-saale-schleife.zip",
+      "size": 1735298,
+      "sha256": "c62a43bca42312dbea926237335b3f4f48ca007b8d63167c090b2a59c5733833",
+      "osm": "2026-12-08"
+    },
+    "de-hamburg-binnenalster": {
+      "builder": 3,
+      "file": "de-hamburg-binnenalster.zip",
+      "url": "de-hamburg-binnenalster.zip",
+      "size": 1227533,
+      "sha256": "e007a533ba2937e94981e3b542739d847872551901d1f18d8477382bcfb18f97",
+      "osm": "2026-12-08"
+    },
+    "de-hamburg-koehlbrandbruecke": {
+      "builder": 3,
+      "file": "de-hamburg-koehlbrandbruecke.zip",
+      "url": "de-hamburg-koehlbrandbruecke.zip",
+      "size": 2579014,
+      "sha256": "fc11f6e2b4b6bab0ea3148398ee4faa7035de04fc59bed617eab360585a2eca5",
+      "osm": "2026-12-08"
+    },
+    "de-hamburg-reeperbahn": {
+      "builder": 3,
+      "file": "de-hamburg-reeperbahn.zip",
+      "url": "de-hamburg-reeperbahn.zip",
+      "size": 1817912,
+      "sha256": "a79efea75fc54e641071a87812b77ca6a3de9236e8f2d9fe5c6187dab0736d7c",
+      "osm": "2026-12-08"
+    },
+    "de-hamburg-speicherstadt": {
+      "builder": 3,
+      "file": "de-hamburg-speicherstadt.zip",
+      "url": "de-hamburg-speicherstadt.zip",
+      "size": 1363737,
+      "sha256": "badb3894dd6c3517e4968712bb54da822376df9c6c5634f108bf18d4fa59dd52",
+      "osm": "2026-12-08"
+    },
+    "de-hamburg-stadtpark": {
+      "builder": 3,
+      "file": "de-hamburg-stadtpark.zip",
+      "url": "de-hamburg-stadtpark.zip",
+      "size": 1678168,
+      "sha256": "e872289e69e5cf4b82f39b349c897e6622ceb6338a902dfe009d5d19584ffaf9",
+      "osm": "2026-12-08"
+    },
+    "de-hannover-rathaus": {
+      "builder": 3,
+      "file": "de-hannover-rathaus.zip",
+      "url": "de-hannover-rathaus.zip",
+      "size": 1547969,
+      "sha256": "1017f5632c1238633ca375dd283cb09087d2f2583c499391b9cddbcbc745ca28",
+      "osm": "2026-12-08"
+    },
+    "de-harz-hochstrasse": {
+      "builder": 3,
+      "file": "de-harz-hochstrasse.zip",
+      "url": "de-harz-hochstrasse.zip",
+      "size": 2403853,
+      "sha256": "ab0abe334a5c4d752442d16b526627595c85a5f6d3e2383c60d4ae01bb9ec1e4",
+      "osm": "2026-12-08"
+    },
+    "de-heidelberg-neckarufer": {
+      "builder": 3,
+      "file": "de-heidelberg-neckarufer.zip",
+      "url": "de-heidelberg-neckarufer.zip",
+      "size": 2489766,
+      "sha256": "0eb1a9bba2bed482d9416b9d6e813d40c762608e9861d5a03b58bb90456277ae",
+      "osm": "2026-12-08"
+    },
+    "de-hochmoselbruecke": {
+      "builder": 3,
+      "file": "de-hochmoselbruecke.zip",
+      "url": "de-hochmoselbruecke.zip",
+      "size": 2943976,
+      "sha256": "e1efb5d05ac63055ce8e0ac24671c136991fa53b5758042ea3a618a6d785a2cf",
+      "osm": "2026-12-08"
+    },
+    "de-hohenstein-kurs": {
+      "builder": 3,
+      "file": "de-hohenstein-kurs.zip",
+      "url": "de-hohenstein-kurs.zip",
+      "size": 1427654,
+      "sha256": "ac96875e6d864f2c218363366c82453115c371181855334dbd3a2931f7c1e878",
+      "osm": "2026-12-07"
+    },
+    "de-jena-innenstadt": {
+      "builder": 3,
+      "file": "de-jena-innenstadt.zip",
+      "url": "de-jena-innenstadt.zip",
+      "size": 1486677,
+      "sha256": "29fd95bf60e24bb909e78708ab2e9228ad2103404ae7b0c686ab577299a4edd9",
+      "osm": "2026-12-05"
+    },
+    "de-kassel-wilhelmshoehe": {
+      "builder": 3,
+      "file": "de-kassel-wilhelmshoehe.zip",
+      "url": "de-kassel-wilhelmshoehe.zip",
+      "size": 1815704,
+      "sha256": "ba0d14c7675fa93f0608be1bdb91a8629a30fb0eb2009e55be0d23838cd5ccac",
+      "osm": "2026-12-08"
+    },
+    "de-kiel-foerde": {
+      "builder": 3,
+      "file": "de-kiel-foerde.zip",
+      "url": "de-kiel-foerde.zip",
+      "size": 1835856,
+      "sha256": "732e7711417f36db7b8af7fe4ac61bdfe49ad45e91b538a5df0a50b07c03f1d3",
+      "osm": "2026-12-08"
+    },
+    "de-koblenz-deutsches-eck": {
+      "builder": 3,
+      "file": "de-koblenz-deutsches-eck.zip",
+      "url": "de-koblenz-deutsches-eck.zip",
+      "size": 1134898,
+      "sha256": "5effb3c6b1db732b875b12af7bcff3cc345f6638f9e952b1d8b7ea04adce66f5",
+      "osm": "2026-12-08"
+    },
+    "de-koeln-rheinufer": {
+      "builder": 3,
+      "file": "de-koeln-rheinufer.zip",
+      "url": "de-koeln-rheinufer.zip",
+      "size": 2061502,
+      "sha256": "3bd86e9c282cfa45df919b17e36b9ac18ccafb9cdd8f19e61f4d7720b8274d56",
+      "osm": "2026-12-08"
+    },
+    "de-kurpfalz-ring": {
+      "builder": 3,
+      "file": "de-kurpfalz-ring.zip",
+      "url": "de-kurpfalz-ring.zip",
+      "size": 1826342,
+      "sha256": "798d3f80d43c75057d979c2c091050ce99b28d4bef45caacc803d8bf6f3d3fc4",
+      "osm": "2026-12-08"
+    },
+    "de-lausitz-kurs": {
+      "builder": 3,
+      "file": "de-lausitz-kurs.zip",
+      "url": "de-lausitz-kurs.zip",
+      "size": 1247476,
+      "sha256": "10b0e24f660b5620d0264c2f4d167a5d56baa4bf8d6577dd4f7504d30fbbe36e",
+      "osm": "2026-12-08"
+    },
+    "de-leipzig-ring": {
+      "builder": 3,
+      "file": "de-leipzig-ring.zip",
+      "url": "de-leipzig-ring.zip",
+      "size": 2162388,
+      "sha256": "51f3e8957380ed2285e987834cc671d3e768643204a864ea2dd43f9cc9774a20",
+      "osm": "2026-12-07"
+    },
+    "de-luebeck-holstentor": {
+      "builder": 3,
+      "file": "de-luebeck-holstentor.zip",
+      "url": "de-luebeck-holstentor.zip",
+      "size": 2382490,
+      "sha256": "ba772274585849b22c2caaf51d15863f051e1dc248a1e131ac645c27c15dd6a4",
+      "osm": "2026-12-08"
+    },
+    "de-magdeburg-dom": {
+      "builder": 3,
+      "file": "de-magdeburg-dom.zip",
+      "url": "de-magdeburg-dom.zip",
+      "size": 1481891,
+      "sha256": "28de7a44bfd407849ac50de36abbc6bf8b73c78379df674370504a9d61b33527",
+      "osm": "2026-12-08"
+    },
+    "de-mainz-rheinufer": {
+      "builder": 3,
+      "file": "de-mainz-rheinufer.zip",
+      "url": "de-mainz-rheinufer.zip",
+      "size": 2064323,
+      "sha256": "0378079fb680f1d8d4ec85b5ce4c81de426584f350c511aee290d5e407e2ae2c",
+      "osm": "2026-12-08"
+    },
+    "de-mettlach-saarschleife": {
+      "builder": 3,
+      "file": "de-mettlach-saarschleife.zip",
+      "url": "de-mettlach-saarschleife.zip",
+      "size": 2596791,
+      "sha256": "810635dc8998a00c8fe3c6e6408ab8e2ddf514c10546f1dba0765e7edc7bb493",
+      "osm": "2026-12-08"
+    },
+    "de-muenchen-altstadtring": {
+      "builder": 3,
+      "file": "de-muenchen-altstadtring.zip",
+      "url": "de-muenchen-altstadtring.zip",
+      "size": 1985228,
+      "sha256": "2823c87d057fd8412179862464b1da86169330f986eb6a7a150d8ee88f4c1dbd",
+      "osm": "2026-12-08"
+    },
+    "de-potsdam-innenstadt": {
+      "builder": 3,
+      "file": "de-potsdam-innenstadt.zip",
+      "url": "de-potsdam-innenstadt.zip",
+      "size": 2967737,
+      "sha256": "f5cfa3ba59b7ac459b3a82ee0de94622f3ebe69cd1836527668a9443a5072c6d",
+      "osm": "2026-12-08"
+    },
+    "de-rendsburg-kanaltunnel": {
+      "builder": 3,
+      "file": "de-rendsburg-kanaltunnel.zip",
+      "url": "de-rendsburg-kanaltunnel.zip",
+      "size": 4026365,
+      "sha256": "77c71f9f991476bc1a41108e5aabd37ad75c2064a9a4c29eb0df0efd3f9506c0",
+      "osm": "2026-12-08"
+    },
+    "de-rossfeldpanoramastrasse": {
+      "builder": 3,
+      "file": "de-rossfeldpanoramastrasse.zip",
+      "url": "de-rossfeldpanoramastrasse.zip",
+      "size": 1303677,
+      "sha256": "9ba8c117330092e69e22ecac3c96dc1bc5f7b1f3d585bd100a2204f86a5783e5",
+      "osm": "2026-12-08"
+    },
+    "de-rostock-a20": {
+      "builder": 3,
+      "file": "de-rostock-a20.zip",
+      "url": "de-rostock-a20.zip",
+      "size": 2146569,
+      "sha256": "e27a3bdd12d3f395edc7819590ede0b3775eeee496ad8a0189304c429a5c3704",
+      "osm": "2026-12-08"
+    },
+    "de-rostock-stadthafen": {
+      "builder": 3,
+      "file": "de-rostock-stadthafen.zip",
+      "url": "de-rostock-stadthafen.zip",
+      "size": 1675867,
+      "sha256": "ab25c7d52debbfb5ae77d2047face72d10bca4a7d552fa6bc06c6fa5dbad7427",
+      "osm": "2026-12-08"
+    },
+    "de-saarbruecken-st-johann": {
+      "builder": 3,
+      "file": "de-saarbruecken-st-johann.zip",
+      "url": "de-saarbruecken-st-johann.zip",
+      "size": 2187496,
+      "sha256": "637ab18b16e86551a0b8c3e431bdab3dc0adbedfeab7751ce1867b7ba3fd9f6d",
+      "osm": "2026-12-08"
+    },
+    "de-saarbruecken-stadtautobahn": {
+      "builder": 3,
+      "file": "de-saarbruecken-stadtautobahn.zip",
+      "url": "de-saarbruecken-stadtautobahn.zip",
+      "size": 6294379,
+      "sha256": "2d067f08e64d58d2bf092ce56859b9fe84ebea3f013344c11a42f330bc06dbfe",
+      "osm": "2026-12-08"
+    },
+    "de-saarlouis-festung": {
+      "builder": 3,
+      "file": "de-saarlouis-festung.zip",
+      "url": "de-saarlouis-festung.zip",
+      "size": 1329169,
+      "sha256": "fcb0d77ea7ccf7d07d5fa23ea2180a010ccca7de605e30fba41c99ebe9b592d4",
+      "osm": "2026-12-08"
+    },
+    "de-schleizer-dreieck": {
+      "builder": 3,
+      "file": "de-schleizer-dreieck.zip",
+      "url": "de-schleizer-dreieck.zip",
+      "size": 975222,
+      "sha256": "748e17be9a22634cc638cd30e4b1f1b2b2419cd87cb6741f77647d3211fcea15",
+      "osm": "2026-12-05"
+    },
+    "de-schottenring": {
+      "builder": 3,
+      "file": "de-schottenring.zip",
+      "url": "de-schottenring.zip",
+      "size": 3472837,
+      "sha256": "2f051a734388d065f8540245ec93495deff99f31553e8e0b8000a1ebce4d5dc6",
+      "osm": "2026-12-08"
+    },
+    "de-schwerin-schloss": {
+      "builder": 3,
+      "file": "de-schwerin-schloss.zip",
+      "url": "de-schwerin-schloss.zip",
+      "size": 2082808,
+      "sha256": "e30efbaaa97f990b6272cfed0fa731d812226be65696f184607782058fdcec3f",
+      "osm": "2026-12-08"
+    },
+    "de-solitude-ring": {
+      "builder": 3,
+      "file": "de-solitude-ring.zip",
+      "url": "de-solitude-ring.zip",
+      "size": 2339239,
+      "sha256": "e6d6364995308dfcfe0dfea5f6690b70d3210f3e0354b7eb4754d5962aab197e",
+      "osm": "2026-12-08"
+    },
+    "de-stadtkurs-dutzendteich": {
+      "builder": 3,
+      "file": "de-stadtkurs-dutzendteich.zip",
+      "url": "de-stadtkurs-dutzendteich.zip",
+      "size": 696369,
+      "sha256": "2ea185033166364b77ce00d9298048610a4e896a6b8b7d53d4750a519a40e458",
+      "osm": "2026-12-08"
+    },
+    "de-stralsund-altstadt": {
+      "builder": 3,
+      "file": "de-stralsund-altstadt.zip",
+      "url": "de-stralsund-altstadt.zip",
+      "size": 1711261,
+      "sha256": "98cbbd1cab120706074fc38cb7afa4748a31dc048786dae66bd1aa94800e342e",
+      "osm": "2026-12-08"
+    },
+    "de-stralsund-ruegenbruecke": {
+      "builder": 3,
+      "file": "de-stralsund-ruegenbruecke.zip",
+      "url": "de-stralsund-ruegenbruecke.zip",
+      "size": 3601369,
+      "sha256": "b4cdeea5b8d99318a7d15962b0c321a2ad62d60669d605a442d1a1753ab39d00",
+      "osm": "2026-12-08"
+    },
+    "de-stuttgart-kulturmeile": {
+      "builder": 3,
+      "file": "de-stuttgart-kulturmeile.zip",
+      "url": "de-stuttgart-kulturmeile.zip",
+      "size": 2248848,
+      "sha256": "fe3015ec2a3def8890b8f0ef439b42cd33acaa694779d6daf96baed971264d66",
+      "osm": "2026-12-08"
+    },
+    "de-trier-porta-nigra": {
+      "builder": 3,
+      "file": "de-trier-porta-nigra.zip",
+      "url": "de-trier-porta-nigra.zip",
+      "size": 2703200,
+      "sha256": "cd51010ec6b580cc1a02993f0d0495c110be38102665b98518bec141e28c1658",
+      "osm": "2026-12-08"
+    },
+    "de-wernigerode-altstadt": {
+      "builder": 3,
+      "file": "de-wernigerode-altstadt.zip",
+      "url": "de-wernigerode-altstadt.zip",
+      "size": 2107017,
+      "sha256": "3f0bcc8f14ca3340c103ba5f4892802823e114de293c017621e1f3f344d8bf5c",
+      "osm": "2026-12-08"
+    },
+    "de-wiesbaden-kurhaus": {
+      "builder": 3,
+      "file": "de-wiesbaden-kurhaus.zip",
+      "url": "de-wiesbaden-kurhaus.zip",
+      "size": 2984310,
+      "sha256": "cf0452d327b9707ddb0a936fcd42ec385f96b00a6c371493a97115ab71050afc",
+      "osm": "2026-12-08"
+    },
+    "de-wolfsburg-kanal": {
+      "builder": 3,
+      "file": "de-wolfsburg-kanal.zip",
+      "url": "de-wolfsburg-kanal.zip",
+      "size": 2099132,
+      "sha256": "ffa0ddbd0d5be3705e634945a874a5f2bedad80a24d85d9454674bd0f6b53770",
+      "osm": "2026-12-08"
+    },
+    "de-wuerzburg-residenz": {
+      "builder": 3,
+      "file": "de-wuerzburg-residenz.zip",
+      "url": "de-wuerzburg-residenz.zip",
+      "size": 2567035,
+      "sha256": "97e796b0fd8882b4e24068afcc48ae5bef4844459c4f08b14d5fe1b88bd42380",
+      "osm": "2026-12-08"
+    }
+  }
+}
